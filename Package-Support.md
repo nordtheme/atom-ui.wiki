@@ -1,0 +1,2 @@
+This theme contains optimized styles for various packages to achieve a consistent and uniform UI experience.  
+You can create an [issue](https://github.com/arcticicestudio/nord-atom-ui/issues) to request support for a specific package or suggest improvements.
